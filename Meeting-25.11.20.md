@@ -1,0 +1,1 @@
+[Wojteks' notes on spheroid ](https://sf.gsi.de/f/7341d96c7f5844c0a885/?dl=1)
