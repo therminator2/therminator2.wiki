@@ -1,7 +1,6 @@
-# Discussion on further extensions for the few-GeV energy regime
+Discussion on further extensions for the few-GeV energy regime
 
-Can I edit or not?
+Join Zoom Meeting
+https://tu-darmstadt.zoom.us/j/86946244776
 
-And can I?
-
-Yes, i can 👍 
+Meeting ID: 869 4624 4776
